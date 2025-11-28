@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nhổ Răng - Nha Khoa Smile</title>
+    <style>
+        /* Giữ nguyên CSS từ dichvu.html để nhất quán */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        body {
+            background: #f4f4f4;
+        }
+        header {
+            background: #007bff;
+            padding: 20px 40px;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        header a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 18px;
+        }
+        header a:hover {
+            text-decoration: underline;
+        }
+        .title {
+            text-align: center;
+            padding: 40px 0 10px;
+            font-size: 35px;
+            font-weight: bold;
+            color: #007bff;
+        }
+        .subtitle {
+            text-align: center;
+            font-size: 18px;
+            margin-bottom: 40px;
+            color: #555;
+        }
+        .details-section {
+            padding: 40px;
+            background: white;
+            margin: 20px 40px;
+            border-radius: 12px;
+            box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+            animation: fadeUp 1s ease forwards;
+        }
+        .details-section h3 {
+            color: #007bff;
+            margin-bottom: 15px;
+        }
+        .details-section ul {
+            list-style: disc;
+            padding-left: 20px;
+        }
+        .pricing-section {
+            padding: 40px;
+            background: #f9f9f9;
+            margin: 20px 40px;
+            border-radius: 12px;
+            animation: fadeUp 1s ease forwards;
+        }
+        .pricing-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        .pricing-table th, .pricing-table td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: left;
+        }
+        .pricing-table th {
+            background: #007bff;
+            color: white;
+        }
+        .video-section {
+            padding: 40px;
+            text-align: center;
+            background: white;
+            margin: 20px 40px;
+            border-radius: 12px;
+            box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+            animation: fadeUp 1s ease forwards;
+        }
+        .video-section iframe {
+            width: 100%;
+            max-width: 560px;
+            height: 315px;
+            border-radius: 10px;
+        }
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <h2>Nha Khoa Smile</h2>
+    <nav>
+        <a href="index.html">Trang chủ</a>
+        <a href="dichvu.html">Dịch vụ</a>
+        <a href="chamsoc.html">Chăm sóc</a>
+        <a href="lienhe.html">Liên hệ</a>
+    </nav>
+</header>
+
+<h2 class="title">NHỔ RĂNG</h2>
+<p class="subtitle">Nhổ răng an toàn, nhẹ nhàng, không đau với công nghệ hiện đại</p>
+
+<!-- Chi Tiết Thủ Thuật -->
+<section class="details-section">
+    <h3>Chi Tiết Thủ Thuật</h3>
+    <ul>
+        <li><strong>Khám và chuẩn bị:</strong> Bác sĩ kiểm tra tình trạng răng miệng, chụp X-quang để đánh giá vị trí răng và mức độ phức tạp.</li>
+        <li><strong>Gây tê:</strong> Sử dụng gây tê cục bộ để đảm bảo không đau đớn trong suốt quá trình.</li>
+        <li><strong>Nhổ răng:</strong> Áp dụng công cụ chuyên dụng như kìm nhổ hoặc siêu âm để loại bỏ răng một cách nhẹ nhàng. Đối với răng khôn mọc lệch, sử dụng kỹ thuật phẫu thuật nhỏ.</li>
+        <li><strong>Chăm sóc sau nhổ:</strong> Hướng dẫn băng ép, thuốc giảm đau, và chế độ ăn uống. Thời gian phục hồi: 3-7 ngày, tránh ăn đồ cứng và hút thuốc.</li>
+        <li><strong>Lợi ích:</strong> Ngăn ngừa nhiễm trùng, giảm đau răng, và chuẩn bị cho các điều trị khác như cấy ghép.</li>
+    </ul>
+</section>
+
+<!-- Giá Cả -->
+<section class="pricing-section">
+    <h3>Giá Cả</h3>
+    <table class="pricing-table">
+        <thead>
+            <tr>
+                <th>Loại Nhổ Răng</th>
+                <th>Giá (VNĐ)</th>
+                <th>Ghi Chú</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Nhổ răng sữa</td>
+                <td>200,000 - 500,000</td>
+                <td>Đơn giản, không phức tạp.</td>
+            </tr>
+            <tr>
+                <td>Nhổ răng vĩnh viễn thông thường</td>
+                <td>500,000 - 1,000,000</td>
+                <td>Áp dụng cho răng cửa hoặc hàm trên.</td>
+            </tr>
+            <tr>
+                <td>Nhổ răng khôn</td>
+                <td>1,500,000 - 3,000,000</td>
+                <td>Phức tạp hơn, có thể cần phẫu thuật.</td>
+            </tr>
+            <tr>
+                <td>Nhổ răng khôn mọc lệch</td>
+                <td>2,500,000 - 5,000,000</td>
+                <td>Bao gồm gây mê và chăm sóc hậu phẫu.</td>
+            </tr>
+        </tbody>
+    </table>
+    <p style="margin-top: 15px; font-style: italic;">* Giá có thể thay đổi tùy theo trường hợp cụ thể. Liên hệ để nhận tư vấn miễn phí.</p>
+</section>
+
+<!-- Video Hướng Dẫn -->
+<section class="video-section">
+    <h3>Video Hướng Dẫn Quy Trình Nhổ Răng</h3>
+    <iframe src="https://www.youtube.com/embed/example-video-id" title="Hướng dẫn nhổ răng" allowfullscreen></iframe>
+    <p style="margin-top: 15px;">Xem video để hiểu rõ hơn về quy trình an toàn tại Nha Khoa Smile.</p>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dịch vụ nha khoa</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: #f4f4f4;
+        }
+
+        /* HEADER */
+        header {
+            background: #007bff;
+            padding: 20px 40px;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 18px;
+        }
+
+        header a:hover {
+            text-decoration: underline;
+        }
+
+        /* TITLE */
+        .title {
+            text-align: center;
+            padding: 40px 0 10px;
+            font-size: 35px;
+            font-weight: bold;
+            color: #007bff;
+        }
+
+        .subtitle {
+            text-align: center;
+            font-size: 18px;
+            margin-bottom: 40px;
+            color: #555;
+        }
+
+        /* SERVICE GRID */
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            padding: 0 40px 60px;
+        }
+
+        /* SERVICE CARD */
+        .service-card {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+            
+            /* Animation xuất hiện */
+            opacity: 0;
+            transform: translateY(40px);
+            animation: fadeUp 1s ease forwards;
+        }
+
+        /* Animation Delay cho tất cả 12 card */
+        .service-card:nth-child(1) { animation-delay: 0.1s; }
+        .service-card:nth-child(2) { animation-delay: 0.25s; }
+        .service-card:nth-child(3) { animation-delay: 0.4s; }
+        .service-card:nth-child(4) { animation-delay: 0.55s; }
+        .service-card:nth-child(5) { animation-delay: 0.7s; }
+        .service-card:nth-child(6) { animation-delay: 0.85s; }
+        .service-card:nth-child(7) { animation-delay: 1s; }
+        .service-card:nth-child(8) { animation-delay: 1.15s; }
+        .service-card:nth-child(9) { animation-delay: 1.3s; }
+        .service-card:nth-child(10) { animation-delay: 1.45s; }
+        .service-card:nth-child(11) { animation-delay: 1.6s; }
+        .service-card:nth-child(12) { animation-delay: 1.75s; }
+
+        /* Hover Effect */
+        .service-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0px 8px 25px rgba(0,0,0,0.2);
+            transition: 0.3s;
+        }
+
+        /* ICON */
+        .service-card img {
+            width: 110px;
+            margin-bottom: 15px;
+        }
+
+        .service-card h3 {
+            font-size: 22px;
+            margin-bottom: 10px;
+            color: #007bff;
+        }
+
+        .service-card p {
+            font-size: 16px;
+            color: #444;
+            margin-bottom: 15px;
+        }
+
+        /* Nút liên kết */
+        .service-card .buttons {
+            display: flex;
+            justify-content: space-around;
+            gap: 10px;
+        }
+
+        .service-card a {
+            display: inline-block;
+            padding: 8px 12px;
+            background: #007bff;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .service-card a:hover {
+            background: #0056b3;
+        }
+
+        /* Animation Keyframes */
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>Nha Khoa Smile</h2>
+    <nav>
+        <a href="index.html">Trang chủ</a>
+        <a href="dichvu.html">Dịch vụ</a>
+        <a href="chamsoc.html">Chăm sóc</a>
+        <a href="lienhe.html">Liên hệ</a>
+    </nav>
+</header>
+
+<h2 class="title">DỊCH VỤ NHA KHOA</h2>
+<p class="subtitle">Mang đến cho bạn nụ cười đẹp và khỏe mạnh nhất</p>
+
+<div class="services">
+
+    <div class="service-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/3006/3006872.png">
+        <h3>Nhổ răng</h3>
+        <p>Nhổ răng an toàn, nhẹ nhàng, không đau với công nghệ hiện đại.</p>
+        <div class="buttons">
+            <a href="nhorang.html">Xem Chi Tiết</a>
+            <a href="datlich.html">Đặt Lịch</a>
+        </div>
+    </div>
+
+    <div class="service-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/3006/3006871.png">
+        <h3>Niềng răng</h3>
+        <p>Niềng răng giúp bạn tự tin hơn với hàm răng đều và chuẩn khớp cắn.</p>
+        <div class="buttons">
+            <a href="nieng-rang.html">Xem Chi Tiết</a>
+            <a href="datlich.html">Đặt Lịch</a>
+        </div>
+    </div>
+
+    <div class="service-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/3006/3006877.png">
+        <h3>Tẩy trắng răng</h3>
+        <p>Công nghệ tẩy trắng tiên tiến, an toàn và hiệu quả nhanh.</p>
+        <div class="buttons">
+            <a href="#details">Xem Chi Tiết</a> <!-- Thay bằng link thực nếu có trang riêng -->
+            <a href="datlich.html">Đặt Lịch</a>
+        </div>
+    </div>
+
+    <!-- DỊCH VỤ MỚI 4 -->
+    <div class="service-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/3006/3006874.png">
+        <h3>Bọc răng sứ</h3>
+        <p>Thẩm mỹ cao, bền chắc, không gây hôi miệng, bảo hành lâu dài.</p>
+        <div class="buttons">
+            <a href="#details">Xem Chi Tiết</a>
+            <a href="datlich.html">Đặt Lịch</a>
+        </div>
+    </div>
+
+    <!-- DỊCH VỤ MỚI 5 -->
+    <div class="service-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/3006/3006866.png">
+        <h3>Cấy ghép Implant</h3>
+        <p>Giải pháp thay thế răng đã mất, ăn nhai như răng thật.</p>
+        <div class="buttons">
+            <a href="#details">Xem Chi Tiết</a>
+            <a href="datlich.html">Đặt Lịch</a>
+        </div>
+    </div>
+
+    <!-- DỊCH VỤ MỚI 6 -->
+    <div class="service-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/3006/3006854.png">
+        <h3>Chữa tủy răng</h3>
+        <p>Điều trị tủy tận gốc, giảm đau, ngăn ngừa viêm nhiễm lan rộng.</p>
+        <div class="buttons">
+            <a href="#details">Xem Chi Tiết</a>
+            <a href="datlich.html">Đặt Lịch</a>
+        </div>
+    </div>
+
+    <!-- DỊCH VỤ MỚI 7 -->
+    <div class="service-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/3006/3006875.png">
+        <h3>Trám răng thẩm mỹ</h3>
+        <p>Khôi phục răng sâu, vỡ mẻ bằng vật liệu composite cao cấp.</p>
+        <div class="buttons">
+            <a href="#details">Xem Chi Tiết</a>
+            <a href="datlich.html">Đặt Lịch</a>
+        </div>
+    </div>
+
+    <!-- DỊCH VỤ MỚI 8 -->
+    <div class="service-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/3006/3006868.png">
+        <h3>Răng trẻ em</h3>
+        <p>Chăm sóc – trám – nhổ răng sữa an toàn cho trẻ nhỏ.</p>
+        <div class="buttons">
+            <a href="#details">Xem Chi Tiết</a>
+            <a href="datlich.html">Đặt Lịch</a>
+        </div>
+    </div>
+
+    <!-- DỊCH VỤ MỚI 9 -->
+    <div class="service-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/3006/3006870.png">
+        <h3>Làm răng thẩm mỹ</h3>
+        <p>Tạo nụ cười đẹp tự nhiên, phù hợp khuôn miệng & gương mặt.</p>
+        <div class="buttons">
+            <a href="#details">Xem Chi Tiết</a>
+            <a href="datlich.html">Đặt Lịch</a>
+        </div>
+    </div>
+
+    <!-- DỊCH VỤ MỚI 10 -->
+    <div class="service-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/3006/3006862.png">
+        <h3>Điều trị viêm nha chu</h3>
+        <p>Chuyên sâu, loại bỏ vi khuẩn, giữ răng chắc khỏe lâu dài.</p>
+        <div class="buttons">
+            <a href="#details">Xem Chi Tiết</a>
+            <a href="datlich.html">Đặt Lịch</a>
+        </div>
+    </div>
+
+    <!-- DỊCH VỤ MỚI 11 -->
+    <div class="service-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/3006/3006880.png">
+        <h3>Cạo vôi – đánh bóng</h3>
+        <p>Lấy sạch mảng bám, làm răng sáng bóng, ngăn ngừa hôi miệng.</p>
+        <div class="buttons">
+            <a href="#details">Xem Chi Tiết</a>
+            <a href="datlich.html">Đặt Lịch</a>
+        </div>
+    </div>
+
+    <!-- DỊCH VỤ MỚI 12 -->
+    <div class="service-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/3456/3456426.png">
+        <h3>Chụp X-quang răng</h3>
+        <p>Chuẩn đoán chính xác, hỗ trợ điều trị chuyên sâu.</p>
+        <div class="buttons">
+            <a href="#details">Xem Chi Tiết</a>
+            <a href="datlich.html">Đặt Lịch</a>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
